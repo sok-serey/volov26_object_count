@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pt binary
+*.onnx binary
+*.rknn binary
+*.jpg binary
+*.png binary

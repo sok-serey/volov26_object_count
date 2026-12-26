@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Training output and caches
+runs/
+/*.pt
+*.cache
+
+# Product photos and images made from them: no permission to publish yet
+/raw/
+/dataset/
+/samples/
+
+# Local only
+/project.zip
+/HANDOFF.md
+/training_logs/session_scripts/
+.env
+.vscode/
+.DS_Store
+Thumbs.db

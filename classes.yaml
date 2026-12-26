@@ -1,0 +1,13 @@
+# Order = YOLO class id. Never reorder once a model is trained; only append.
+# 1-way and 2-way switches look identical from the front, so they share a class.
+- switch_1gang
+- switch_2gang
+- switch_3gang
+- switch_4gang
+- switch_fan_speed
+- socket_universal_usb
+- socket_data
+- socket_telephone
+- socket_telephone_data
+- socket_tv
+- socket_tv_data
