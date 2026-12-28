@@ -11,6 +11,8 @@ runs/
 
 # Product photos and images made from them: no permission to publish yet
 /raw/
+/raw_scenes/
+/raw_empty/
 /dataset/
 /samples/
 
